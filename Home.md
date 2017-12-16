@@ -10,6 +10,7 @@ We're going to take you step-by-step to learn python, build full system using Py
       * How To Study The Course
       * Course Notes
 
+
    - Python Introduction
       * Programming Intro
       * Why Python .. ?
@@ -18,10 +19,12 @@ We're going to take you step-by-step to learn python, build full system using Py
       * Interpreter VS Compiler
       * Python Help
 
+
    - Python Basics 
       * Python Variables
       * Python Operators
       * Help Method
+
 
    - Python Conditions
       * Python Conditions Part 1
@@ -36,15 +39,18 @@ We're going to take you step-by-step to learn python, build full system using Py
       * Python Loops Examples Part 1
       * Python Loops Examples Part 2
 
+
    - Python Functions
       * Python Functions Part 1
       * Python Functions Part 2
+
 
    - Python Data Types In Details
       * Python Strings
       * Python Lists
       * Python Tuples
       * Python Dictionaries
+
 
    - Python Object Oriented Programming
       * Python Object Oriented Programming Intro
@@ -59,6 +65,7 @@ We're going to take you step-by-step to learn python, build full system using Py
       * Python COnstructor Inheritance (Super)
       * Python Multiple Inheritance
       * Python OOP Review
+
 
    - Python Built-In Modules
       * Python Modules Part 1
